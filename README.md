@@ -81,6 +81,7 @@ While not in the top usage list, these MCP servers are also worth mentioning:
 - [Smithery.ai](https://smithery.ai/) - A registry of MCP servers
 - [MCP Reference Servers](https://github.com/smithery-ai/reference-servers) - Official repository with reference implementations
 - [Model Context Protocol Documentation](https://modelcontextprotocol.io/) - Official documentation
+- [ReMynd](https://github.com/move37-com/remynd-mcp) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Contributing
 
